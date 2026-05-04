@@ -1,0 +1,217 @@
+body {
+  text-align:center;
+  font-weight:;
+  margin-top:+200px;
+  background-color:black;
+}
+
+h2 {
+  color:none;
+  font-weight: bold;
+}
+input {
+  width: 320px;
+  height: 50px;
+  margin:10px;
+  font-size: 20px;
+  color:white;
+  font-weight:bold;
+  text-align: right;
+  border-radius:10px;
+  background-color:black;
+  border:1px solid black
+}
+
+button {
+  background-color:#655A31;
+  width: 55px;
+  height: 55px;
+  margin: 5px;
+  font-size: 20px;
+  color: white;
+  font;font-weight: bold;
+  border-radius: 20px;
+  border:1px solid black;
+}
+
+.btn1 {
+  width:70px;
+}
+
+.btn2{
+  margin-top:6px;
+  width:70px;
+}
+
+.btn3{
+  background-color:#FFAA1D;
+  width:70px;
+}
+
+
+.btn4 {
+  width:70px;
+}
+
+.btn5 {
+  width:70px;
+  color:#02BFFF;
+}
+
+.btn6 {
+  width:70px;
+}
+
+.btn7 {
+  width:70px;
+}
+
+.btn8 {
+  width:70px;
+}
+
+.btn9 {
+  background-color:#FF0303;
+  border:red;
+  font-weight:bold;
+  width:70px;
+}
+.btn10 {
+  width:70px;
+}
+
+.btn11 {
+  width:70px;
+}
+
+.btn12 {
+  width:70px;
+}
+
+.btn13 {
+  width:70px;
+  background-color:#6FFF7D;
+}
+
+.btn14 {
+  width:70px;
+}
+
+.btn15 {
+  width:70px;
+}
+
+.btn16 {
+  width:70px;
+}
+
+.btn17 {
+  margin-left:px;
+  width:70px;
+}
+
+.btn18 {
+  width:70px;
+  margin-left:;
+}
+
+.btn19 {
+  background-color:black;
+  color:black;
+  width:70px;
+}
+
+.btn20 {
+  width:70px;
+}
+
+/* Menu */
+.menu {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+}
+
+.menu-box {
+  display: none;
+  background: white;
+  border: 1px solid #ccc;
+  padding: 10px;
+}
+
+.menu-box p {
+  margin: 5px 0;
+  cursor: pointer;
+}
+
+/* Dark mode */
+.dark {
+  background: #111;
+  color: white;
+}
+
+.dark input {
+  background: #222;
+  color: white;
+}
+
+.btn01 {
+  background-color:black;
+  
+}
+
+.btn02 {
+  background-color:black;
+  color:white;
+  text-decoration:none;
+  font-weight: bold;
+  font-size:18px;
+  margin:6mm;
+  
+}
+
+.btn03 {
+  background-color:black;
+  color:white;
+  text-decoration:none;
+  font-weight:bold;
+  font-size:18px;
+  margin:6mm;
+}
+.btn04 {
+  border:2px solid #FFF2E0;
+  border-radius:10px;
+  background-color:gray;
+  color:white;
+  text-decoration:none;
+  font-weight:bold;
+}
+.div6 {
+  background-color:black;
+  margin-top:-655px;
+  padding:10px;
+}
+.div7 {
+  background-color:black;
+  color:white;
+  font-weight:bold;
+  margin-top:-5px;
+}
+
+.div8 {
+  margin-top:-245px;
+}
+.btn02:hover {
+  color:yellow
+}
+.btn03:hover {
+  color:yellow
+}
+
+img {
+  height:190px;
+  width:px;
+  margin:50px;
+  border-radius:10px;
+  border:2px solid white;
+}
